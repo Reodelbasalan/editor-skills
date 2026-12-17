@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="300" viewBox="0 0 200 300" role="img" aria-label="Toto: grade-school kid in a white polo uniform, blue shorts, white socks and black school shoes, sky-blue backpack, proudly holding up his baon coin" style="display: block; overflow: visible; filter: drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff) drop-shadow(5px 6px 0 rgba(27,20,16,0.85))">
+<defs>
+<pattern id="totoInk" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.2" fill="#1B1410" fill-opacity="0.3"></circle></pattern>
+</defs>
+<rect x="56" y="160" width="88" height="70" rx="16" fill="#4FB3E8" stroke="#1B1410" stroke-width="3.5"></rect>
+<rect x="56" y="160" width="88" height="70" rx="16" fill="url(#totoInk)" fill-opacity="0.5"></rect>
+<path d="M88 238 L88 268 M112 238 L112 268" stroke="#1B1410" stroke-width="18" stroke-linecap="round" fill="none"></path>
+<path d="M88 238 L88 268 M112 238 L112 268" stroke="#C98B5B" stroke-width="11.5" stroke-linecap="round" fill="none"></path>
+<path d="M83 256 L93 256 L93 274 L83 274 Z M107 256 L117 256 L117 274 L107 274 Z" fill="#FFFFFF" stroke="#1B1410" stroke-width="2.5" stroke-linejoin="round"></path>
+<path d="M72 286 Q72 272 88 272 Q98 274 98 286 Z" fill="#1B1410" stroke="#1B1410" stroke-width="3" stroke-linejoin="round"></path>
+<path d="M102 286 Q102 274 112 272 Q128 272 128 286 Z" fill="#1B1410" stroke="#1B1410" stroke-width="3" stroke-linejoin="round"></path>
+<path d="M80 276 Q86 274 90 276 M110 276 Q114 274 120 276" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round"></path>
+<path d="M72 212 L128 212 L132 244 L103 244 L100 232 L97 244 L68 244 Z" fill="#26457E" stroke="#1B1410" stroke-width="3.5" stroke-linejoin="round"></path>
+<rect x="92" y="150" width="16" height="12" fill="#C98B5B" stroke="#1B1410" stroke-width="3"></rect>
+<path d="M72 166 Q100 156 128 166 L132 218 L68 218 Z" fill="#FFFFFF" stroke="#1B1410" stroke-width="3.5" stroke-linejoin="round"></path>
+<path d="M114 170 L132 218 L108 218 Z" fill="url(#totoInk)"></path>
+<path d="M86 160 L100 172 L92 178 Z M114 160 L100 172 L108 178 Z" fill="#FFFFFF" stroke="#1B1410" stroke-width="2.5" stroke-linejoin="round"></path>
+<circle cx="100" cy="186" r="2.2" fill="#1B1410"></circle>
+<circle cx="100" cy="200" r="2.2" fill="#1B1410"></circle>
+<path d="M108 186 L122 186 L122 196 Q115 202 108 196 Z" fill="#4FB3E8" stroke="#1B1410" stroke-width="2"></path>
+<path d="M80 166 L76 214 M120 166 L124 200" stroke="#1B1410" stroke-width="9" stroke-linecap="round"></path>
+<path d="M80 166 L76 214 M120 166 L124 200" stroke="#FFC93C" stroke-width="5" stroke-linecap="round"></path>
+<path d="M72 172 Q60 192 66 210" stroke="#1B1410" stroke-width="18" stroke-linecap="round" fill="none"></path>
+<path d="M72 172 Q60 192 66 210" stroke="#C98B5B" stroke-width="11.5" stroke-linecap="round" fill="none"></path>
+<path d="M73 170 Q68 176 66 182" stroke="#1B1410" stroke-width="22" stroke-linecap="round" fill="none"></path>
+<path d="M73 170 Q68 176 66 182" stroke="#FFFFFF" stroke-width="15" stroke-linecap="round" fill="none"></path>
+<circle cx="70" cy="212" r="8.5" fill="#C98B5B" stroke="#1B1410" stroke-width="3"></circle>
+<path d="M128 172 Q152 168 154 138" stroke="#1B1410" stroke-width="18" stroke-linecap="round" fill="none"></path>
+<path d="M128 172 Q152 168 154 138" stroke="#C98B5B" stroke-width="11.5" stroke-linecap="round" fill="none"></path>
+<path d="M127 170 Q136 172 142 169" stroke="#1B1410" stroke-width="22" stroke-linecap="round" fill="none"></path>
+<path d="M127 170 Q136 172 142 169" stroke="#FFFFFF" stroke-width="15" stroke-linecap="round" fill="none"></path>
+<circle cx="156" cy="114" r="14" fill="#FFC93C" stroke="#1B1410" stroke-width="3"></circle>
+<circle cx="156" cy="114" r="9.5" fill="none" stroke="#1B1410" stroke-width="1.5"></circle>
+<text x="156" y="120" text-anchor="middle" font-family="Bungee, sans-serif" font-size="15" fill="#1B1410">₱</text>
+<path d="M174 100 L182 94 M176 114 L186 114 M168 90 L170 80" stroke="#FFC93C" stroke-width="3.5" stroke-linecap="round"></path>
+<circle cx="154" cy="134" r="9" fill="#C98B5B" stroke="#1B1410" stroke-width="3"></circle>
+<circle cx="62" cy="124" r="9" fill="#C98B5B" stroke="#1B1410" stroke-width="3"></circle>
+<circle cx="138" cy="124" r="9" fill="#C98B5B" stroke="#1B1410" stroke-width="3"></circle>
+<ellipse cx="100" cy="118" rx="38" ry="37" fill="#C98B5B" stroke="#1B1410" stroke-width="3.5"></ellipse>
+<ellipse cx="120" cy="128" rx="12" ry="20" fill="#9C5F36" fill-opacity="0.3"></ellipse>
+<path d="M62 116 Q56 78 100 78 Q144 78 138 116 Q132 98 118 96 Q112 104 100 100 Q88 96 82 102 Q68 104 62 116 Z" fill="#1B1410"></path>
+<path d="M98 80 Q100 64 114 66 Q106 70 106 80" fill="#1B1410"></path>
+<ellipse cx="85" cy="122" rx="9" ry="11" fill="#FFFFFF" stroke="#1B1410" stroke-width="2.5"></ellipse>
+<ellipse cx="115" cy="122" rx="9" ry="11" fill="#FFFFFF" stroke="#1B1410" stroke-width="2.5"></ellipse>
+<circle cx="88" cy="121" r="5.5" fill="#1B1410"></circle>
+<circle cx="118" cy="121" r="5.5" fill="#1B1410"></circle>
+<circle cx="90" cy="118.5" r="1.8" fill="#FFFFFF"></circle>
+<circle cx="120" cy="118.5" r="1.8" fill="#FFFFFF"></circle>
+<path d="M77 106 Q85 102 93 106 M107 106 Q115 102 123 106" stroke="#1B1410" stroke-width="3.5" fill="none" stroke-linecap="round"></path>
+<path d="M100 127 Q103 132 98 134" stroke="#1B1410" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+<ellipse cx="74" cy="135" rx="7" ry="4" fill="#E63B2E" fill-opacity="0.45"></ellipse>
+<ellipse cx="126" cy="135" rx="7" ry="4" fill="#E63B2E" fill-opacity="0.45"></ellipse>
+<path d="M86 138 Q100 156 114 138 Z" fill="#6B1D17" stroke="#1B1410" stroke-width="3" stroke-linejoin="round"></path>
+<path d="M89 139 L111 139 L109 143 L91 143 Z" fill="#FFFFFF"></path>
+<path d="M93 148 Q100 144 107 148 Q100 152 93 148 Z" fill="#E86A5C"></path>
+</svg>

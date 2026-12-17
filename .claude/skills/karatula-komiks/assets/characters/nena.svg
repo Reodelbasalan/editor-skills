@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="300" viewBox="0 0 200 300" role="img" aria-label="Aling Nena: tindera in a pink floral duster, hair curlers and gold earrings, fanning herself with an abaniko, giving a side-eye" style="display: block; overflow: visible; filter: drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff) drop-shadow(5px 6px 0 rgba(27,20,16,0.85))">
+<defs>
+<pattern id="nenaDots" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.3" fill="#7E4E2C"></circle></pattern>
+<pattern id="nenaFlower" width="22" height="22" patternUnits="userSpaceOnUse"><rect width="22" height="22" fill="#F28CB1"></rect><circle cx="6" cy="6" r="3.4" fill="#FFF4DC"></circle><circle cx="6" cy="6" r="1.3" fill="#FFC93C"></circle><circle cx="17" cy="16" r="2.6" fill="#FFF4DC"></circle></pattern>
+<pattern id="nenaInk" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.2" fill="#1B1410" fill-opacity="0.3"></circle></pattern>
+</defs>
+<path d="M86 240 L85 274 M114 240 L115 274" stroke="#1B1410" stroke-width="20" stroke-linecap="round" fill="none"></path>
+<path d="M86 240 L85 274 M114 240 L115 274" stroke="#C98B5B" stroke-width="13" stroke-linecap="round" fill="none"></path>
+<ellipse cx="82" cy="283" rx="19" ry="7" fill="#1F4FA3" stroke="#1B1410" stroke-width="3"></ellipse>
+<ellipse cx="118" cy="283" rx="19" ry="7" fill="#1F4FA3" stroke="#1B1410" stroke-width="3"></ellipse>
+<path d="M75 281 L85 274 L93 281 M110 281 L115 274 L125 281" stroke="#FFF4DC" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M64 134 Q36 160 62 188" stroke="#1B1410" stroke-width="20" stroke-linecap="round" fill="none"></path>
+<path d="M64 134 Q36 160 62 188" stroke="#C98B5B" stroke-width="13" stroke-linecap="round" fill="none"></path>
+<rect x="91" y="104" width="18" height="16" fill="#C98B5B" stroke="#1B1410" stroke-width="3"></rect>
+<path d="M62 124 Q100 106 138 124 L152 244 Q100 254 48 244 Z" fill="url(#nenaFlower)" stroke="#1B1410" stroke-width="3.5" stroke-linejoin="round"></path>
+<path d="M124 130 L152 244 Q136 248 124 249 Z" fill="url(#nenaInk)"></path>
+<path d="M80 116 L100 138 L120 116 Q100 126 80 116 Z" fill="#FFF4DC" stroke="#1B1410" stroke-width="3" stroke-linejoin="round"></path>
+<rect x="74" y="168" width="52" height="60" rx="7" fill="#FFF4DC" stroke="#1B1410" stroke-width="3"></rect>
+<rect x="84" y="198" width="32" height="20" rx="4" fill="#FFF4DC" stroke="#1B1410" stroke-width="2.5"></rect>
+<circle cx="100" cy="182" r="10" fill="#FFC93C" stroke="#1B1410" stroke-width="2.5"></circle>
+<text x="100" y="187" text-anchor="middle" font-family="Bungee, sans-serif" font-size="13" fill="#1B1410">₱</text>
+<circle cx="62" cy="190" r="9" fill="#C98B5B" stroke="#1B1410" stroke-width="3"></circle>
+<path d="M136 132 Q166 140 160 106" stroke="#1B1410" stroke-width="20" stroke-linecap="round" fill="none"></path>
+<path d="M136 132 Q166 140 160 106" stroke="#C98B5B" stroke-width="13" stroke-linecap="round" fill="none"></path>
+<path d="M160 102 L134 68 A44 44 0 0 1 188 62 Z" fill="#FFC93C" stroke="#1B1410" stroke-width="3" stroke-linejoin="round"></path>
+<path d="M160 102 L146 64 M160 102 L160 59 M160 102 L174 59" stroke="#1B1410" stroke-width="1.8"></path>
+<path d="M134 68 A44 44 0 0 1 188 62" stroke="#E63B2E" stroke-width="5" fill="none"></path>
+<circle cx="160" cy="104" r="10" fill="#C98B5B" stroke="#1B1410" stroke-width="3"></circle>
+<circle cx="100" cy="34" r="18" fill="#1B1410"></circle>
+<circle cx="60" cy="84" r="9" fill="#C98B5B" stroke="#1B1410" stroke-width="3"></circle>
+<circle cx="140" cy="84" r="9" fill="#C98B5B" stroke="#1B1410" stroke-width="3"></circle>
+<circle cx="61" cy="98" r="4.5" fill="#FFC93C" stroke="#1B1410" stroke-width="2"></circle>
+<circle cx="139" cy="98" r="4.5" fill="#FFC93C" stroke="#1B1410" stroke-width="2"></circle>
+<ellipse cx="100" cy="78" rx="40" ry="40" fill="#C98B5B" stroke="#1B1410" stroke-width="3.5"></ellipse>
+<ellipse cx="122" cy="88" rx="13" ry="22" fill="#9C5F36" fill-opacity="0.3"></ellipse>
+<path d="M60 84 Q54 40 100 38 Q146 40 140 84 Q134 62 100 60 Q70 60 60 84 Z" fill="#1B1410"></path>
+<g stroke="#1B1410" stroke-width="2.5">
+<rect x="68" y="44" width="18" height="12" rx="6" transform="rotate(-25 77 50)" fill="#1F4FA3"></rect>
+<rect x="91" y="38" width="18" height="12" rx="6" fill="#F28CB1"></rect>
+<rect x="114" y="44" width="18" height="12" rx="6" transform="rotate(25 123 50)" fill="#1F4FA3"></rect>
+<rect x="91" y="18" width="18" height="12" rx="6" fill="#FFC93C"></rect>
+</g>
+<ellipse cx="84" cy="83" rx="9" ry="9" fill="#FFFFFF" stroke="#1B1410" stroke-width="2.5"></ellipse>
+<ellipse cx="116" cy="83" rx="9" ry="9" fill="#FFFFFF" stroke="#1B1410" stroke-width="2.5"></ellipse>
+<circle cx="89" cy="85" r="4.5" fill="#1B1410"></circle>
+<circle cx="121" cy="85" r="4.5" fill="#1B1410"></circle>
+<path d="M74 80 Q84 76 94 80 L94 74 L74 74 Z M106 80 Q116 76 126 80 L126 74 L106 74 Z" fill="#C98B5B"></path>
+<path d="M74 80 Q84 76 94 80 M106 80 Q116 76 126 80" stroke="#1B1410" stroke-width="3" fill="none" stroke-linecap="round"></path>
+<path d="M74 70 Q84 66 94 70 M106 62 Q117 55 127 64" stroke="#1B1410" stroke-width="4" fill="none" stroke-linecap="round"></path>
+<path d="M100 88 Q104 95 98 97" stroke="#1B1410" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+<ellipse cx="72" cy="98" rx="7" ry="4" fill="#E63B2E" fill-opacity="0.45"></ellipse>
+<ellipse cx="128" cy="98" rx="7" ry="4" fill="#E63B2E" fill-opacity="0.45"></ellipse>
+<path d="M87 106 Q100 111 114 101" stroke="#C8322A" stroke-width="5" fill="none" stroke-linecap="round"></path>
+<circle cx="119" cy="110" r="1.8" fill="#1B1410"></circle>
+</svg>

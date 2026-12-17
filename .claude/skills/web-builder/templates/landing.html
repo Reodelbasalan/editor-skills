@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="fil">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{PAGE TITLE, ≤60 chars}}</title>
+<meta name="description" content="{{1-2 line summary, ≤155 chars}}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{Share title}}">
+<meta property="og:description" content="{{Share description}}">
+<meta property="og:image" content="assets/og.jpg"><!-- 1200x630 JPG; use the absolute URL once hosted -->
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;800&display=swap" rel="stylesheet"><!-- 2 weights only: 400 body, 800 everything bold -->
+<!-- META PIXEL: paste Del's Pixel ID, then uncomment
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','PIXEL_ID');fbq('track','PageView');
+</script>
+-->
+<style>
+/* Brand tokens: swap per brand (CLAUDE.md "Brand rules").
+   ACU: bg #0B0B0B, accent #FFC20E | Viral UGC: bg #14072B, accent #C9A227, accent2 #8B5CF6, brand #4F1D91
+   beauty: bg #F4F7F5, ink #243E36 | safety: red/white */
+:root{
+  --bg:#0B0B0B; --surface:#161616; --ink:#FFFFFF; --muted:#B8B8B8;
+  --accent:#FFC20E; --accent-ink:#0B0B0B; --line:rgba(255,255,255,.12);
+  --radius:16px; --max:1080px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 Poppins,system-ui,sans-serif;-webkit-font-smoothing:antialiased;padding-bottom:72px}
+img,video,iframe{max-width:100%;display:block}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 16px}
+section{padding:56px 0}
+h1{font-weight:800;font-size:clamp(30px,7vw,54px);line-height:1.1;letter-spacing:-.5px}
+h2{font-weight:800;font-size:clamp(24px,5vw,38px);line-height:1.15;margin-bottom:16px}
+h3{font-weight:800;font-size:19px;margin-bottom:6px}
+.wordmark{font-weight:800;font-size:20px;letter-spacing:.5px;color:var(--ink);text-decoration:none}/* fallback when there is no logo file */
+p.lead{font-size:clamp(17px,2.4vw,20px);color:var(--muted);margin:14px 0 22px}
+.hl{color:var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:14px 26px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font-weight:800;font-size:17px;text-decoration:none;transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.trust{font-size:14px;color:var(--muted);margin-top:10px}
+header{position:sticky;top:0;z-index:10;background:rgba(11,11,11,.94);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}/* rgba line = fallback for old WebViews; match it to --bg */
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+header img{height:32px;width:auto}
+header .btn{min-height:40px;padding:8px 16px;font-size:14px}
+.hero{padding-top:40px;text-align:center}
+.video{margin:28px auto 0;max-width:880px;aspect-ratio:16/9;border-radius:var(--radius);overflow:hidden;background:var(--surface);position:relative}
+.video video,.video iframe{width:100%;height:100%;border:0;object-fit:cover}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.step-n{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:900;margin-bottom:10px}
+ul.check{list-style:none}
+ul.check li{padding-left:30px;position:relative;margin:10px 0}
+ul.check li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:900}
+.price{font-size:clamp(36px,8vw,56px);font-weight:900;color:var(--accent)}
+.sample{display:inline-block;font-size:11px;font-weight:800;letter-spacing:1px;padding:2px 8px;border:1px solid var(--accent);color:var(--accent);border-radius:6px}
+.todo{background:#ff3b30;color:#fff;padding:0 6px;border-radius:4px}/* KAILANGAN PA markers: must be gone before going live */
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:10px 0}
+summary{font-weight:800;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;color:var(--accent);font-weight:900}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);margin-top:10px}
+.center{text-align:center}
+footer{border-top:1px solid var(--line);padding:28px 0;font-size:14px;color:var(--muted);text-align:center}
+footer a{color:var(--muted)}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:8px 16px calc(8px + env(safe-area-inset-bottom));background:rgba(11,11,11,.96);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .25s}
+.sticky.show{transform:none}
+.sticky .btn{width:100%;min-height:48px;padding:10px 20px}/* bar = 64 px + safe area */
+.cta.unset{outline:3px dashed #ff3b30}/* CTA destination still a placeholder */
+.split{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.phones{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.phone{flex:0 0 min(46%,220px);scroll-snap-align:start;aspect-ratio:9/16;border-radius:22px;overflow:hidden;border:2px solid var(--line);background:var(--surface)}
+.phone video,.phone img{width:100%;height:100%;object-fit:cover}
+@media(min-width:900px){.sticky{display:none}body{padding-bottom:0}}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+/* Click-to-load YouTube facade: <button class="yt" data-id="VIDEO_ID"><img src="assets/poster.jpg" alt="Play video"></button> */
+.yt{all:unset;cursor:pointer;display:block;width:100%;height:100%;position:relative}
+.yt img{width:100%;height:100%;object-fit:cover}
+.yt::after{content:"▶";position:absolute;inset:0;margin:auto;width:76px;height:76px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-size:30px}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <img src="assets/logo.png" alt="{{Brand}}" width="120" height="32"><!-- no logo file? use: <a class="wordmark" href="#">{{BRAND}}</a> -->
+  <a class="btn cta" href="#">{{Short CTA}}</a>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <h1 id="headline">{{Headline = ad hook promise}} <span class="hl">{{key words}}</span></h1>
+  <p class="lead">{{Subhead: the mechanism / how, 1-2 lines}}</p>
+  <a class="btn cta" href="#">{{Outcome CTA}}</a>
+  <p class="trust">{{Micro-trust line, real only}}</p>
+  <div class="video">
+    <!-- VSL with sound: click-to-play YouTube (nocookie) -->
+    <!-- <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID?rel=0" title="{{Video title}}" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe> -->
+    <!-- Self-hosted: H.264 MP4 ≤10 MB, poster = hook frame -->
+    <video controls playsinline preload="none" poster="assets/poster.jpg" src="assets/hero.mp4"></video>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>{{Problem headline}}</h2>
+  <div class="grid">
+    <div class="card"><h3>{{Pain 1}}</h3><p>{{In their words}}</p></div>
+    <div class="card"><h3>{{Pain 2}}</h3><p>{{In their words}}</p></div>
+    <div class="card"><h3>{{Pain 3}}</h3><p>{{In their words}}</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>{{Why the usual way fails}}</h2>
+  <p class="lead">{{What they already tried (boost, DIY, cheap editor…) and why it didn't work, 2-3 lines}}</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>{{Mechanism name}}: <span class="hl">3 steps</span></h2>
+  <div class="grid">
+    <div class="card"><span class="step-n">1</span><h3>{{Step}}</h3><p>{{1 line}}</p></div>
+    <div class="card"><span class="step-n">2</span><h3>{{Step}}</h3><p>{{1 line}}</p></div>
+    <div class="card"><span class="step-n">3</span><h3>{{Step}}</h3><p>{{1 line}}</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>{{What you get}}</h2>
+  <ul class="check">
+    <li>{{Item → outcome}}</li>
+    <li>{{Item → outcome}}</li>
+    <li>{{Bonus named after the bottleneck it removes}}</li>
+  </ul>
+</div></section>
+
+<section><div class="wrap">
+  <h2>{{Proof headline}}</h2>
+  <p><span class="sample">SAMPLE</span> {{Remove this label only for real, permitted results}}</p>
+  <!-- 9:16 sample ads on a 16:9 page: phone-frame row (swipes on mobile), click-to-play, posters required -->
+  <div class="phones">
+    <div class="phone"><video controls playsinline preload="none" poster="assets/s1.jpg" src="assets/s1.mp4"></video></div>
+    <div class="phone"><video controls playsinline preload="none" poster="assets/s2.jpg" src="assets/s2.mp4"></video></div>
+    <div class="phone"><video controls playsinline preload="none" poster="assets/s3.jpg" src="assets/s3.mp4"></video></div>
+  </div>
+</div></section>
+
+<section><div class="wrap split">
+  <div class="card"><h3>Para sa'yo 'to kung…</h3><ul class="check"><li>{{fit 1}}</li><li>{{fit 2}}</li><li>{{fit 3}}</li></ul></div>
+  <div class="card"><h3>Hindi 'to para sa'yo kung…</h3><ul class="check"><li>{{not fit 1}}</li><li>{{not fit 2}}</li><li>{{not fit 3}}</li></ul></div>
+</div></section>
+
+<section class="center"><div class="wrap">
+  <h2>{{Offer name}}</h2>
+  <div class="price">{{₱ price}}</div>
+  <p class="lead">{{What's included / real urgency only}}</p>
+  <a class="btn cta" href="#">{{Outcome CTA}}</a>
+</div></section>
+
+<section><div class="wrap">
+  <h2>FAQ</h2>
+  <details><summary>{{Objection 1}}</summary><p>{{Answer}}</p></details>
+  <details><summary>{{Objection 2}}</summary><p>{{Answer}}</p></details>
+  <details><summary>{{Objection 3}}</summary><p>{{Answer}}</p></details>
+</div></section>
+
+<section class="center"><div class="wrap">
+  <h2>{{Final outcome restated / brand CTA line, e.g. "Message Us Now to Secure Yours"}}</h2>
+  <a class="btn cta" href="#">{{Outcome CTA}}</a>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  © <span id="yr"></span> {{Business name}} · <a href="privacy.html">Privacy</a><!-- add " · <a href="terms.html">Terms</a>" only for paid/checkout offers --><br>
+  {{This site is not part of Facebook or Meta Platforms, Inc. (ad-related offers only)}}
+</div></footer>
+
+<div class="sticky" id="sticky"><a class="btn cta" href="#">{{Outcome CTA}}</a></div>
+
+<script>
+// CTA destination: Messenger (m.me), WhatsApp (wa.me) or a form URL.
+const CTA = {type:'messenger', page:'PAGE_USERNAME', wa:'63XXXXXXXXXX', form:'', msg:'Hi! Interested ako sa {{offer}}'};
+const qs = new URLSearchParams(location.search);
+// Ad-matched headline: link each ad to ?v=<key> so the headline repeats that ad's hook (message match).
+const V = { /* a:'{{Hook of ad A}}', b:'{{Hook of ad B}}' */ };
+if (V[qs.get('v')]) document.getElementById('headline').textContent = V[qs.get('v')];
+// m.me ref carries UTM values only (fbclid stays on the page for the Pixel). Skip for health/wellness data sources.
+const ref = ['utm_campaign','utm_content','v'].map(k=>qs.get(k)).filter(Boolean).join('_').replace(/[^\w-]/g,'').slice(0,60);
+function ctaUrl(){
+  if(CTA.type==='messenger') return CTA.page==='PAGE_USERNAME' ? null : 'https://m.me/'+CTA.page+(ref?'?ref='+encodeURIComponent(ref):'');
+  if(CTA.type==='whatsapp') return /X/.test(CTA.wa) ? null : 'https://wa.me/'+CTA.wa+'?text='+encodeURIComponent(CTA.msg);
+  return CTA.form || null;
+}
+const dest = ctaUrl();
+document.querySelectorAll('.cta').forEach(a=>{
+  if(!dest){ a.href='#'; a.classList.add('unset'); return; } // KAILANGAN PA: real destination
+  a.href=dest; // same tab: FB/IG in-app browsers handle m.me/wa.me best without target=_blank
+  a.addEventListener('click',e=>{
+    if(!window.fbq) return;
+    e.preventDefault(); fbq('track','Contact');
+    setTimeout(()=>{ location.href=dest; },250); // let the Pixel request leave before navigating
+  });
+});
+// Sticky bar appears after the hero scrolls away
+const hero=document.querySelector('.hero'), sticky=document.getElementById('sticky');
+new IntersectionObserver(([e])=>sticky.classList.toggle('show',!e.isIntersecting)).observe(hero);
+document.getElementById('yr').textContent=new Date().getFullYear();
+// YouTube facade: load the iframe only on tap (saves ~1 MB and keeps LCP fast)
+document.querySelectorAll('.yt').forEach(b=>b.addEventListener('click',()=>{
+  b.outerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+b.dataset.id+'?autoplay=1&rel=0" title="Video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+}));
+</script>
+</body>
+</html>

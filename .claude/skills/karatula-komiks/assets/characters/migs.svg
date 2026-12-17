@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="300" viewBox="0 0 200 300" role="img" aria-label="Kuya Migs: food-cart owner in a red polka-dot bandana, orange apron over a cream tee, holding up tongs with a fishball and a small hand-painted FISHBALL sign" style="display: block; overflow: visible; filter: drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff) drop-shadow(5px 6px 0 rgba(27,20,16,0.85))">
+<defs>
+<pattern id="migsInk" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.2" fill="#1B1410" fill-opacity="0.3"></circle></pattern>
+<pattern id="migsBand" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#E63B2E"></rect><circle cx="3" cy="3" r="1.8" fill="#FFF4DC"></circle><circle cx="9" cy="9" r="1.8" fill="#FFF4DC"></circle></pattern>
+</defs>
+<path d="M86 222 L85 270 M114 222 L115 270" stroke="#1B1410" stroke-width="24" stroke-linecap="round" fill="none"></path>
+<path d="M86 222 L85 270 M114 222 L115 270" stroke="#3A3440" stroke-width="17" stroke-linecap="round" fill="none"></path>
+<path d="M66 286 Q66 270 84 272 Q98 274 98 286 Z" fill="#F07A2A" stroke="#1B1410" stroke-width="3" stroke-linejoin="round"></path>
+<path d="M102 286 Q102 274 116 272 Q134 270 134 286 Z" fill="#F07A2A" stroke="#1B1410" stroke-width="3" stroke-linejoin="round"></path>
+<circle cx="78" cy="279" r="1.8" fill="#1B1410"></circle><circle cx="86" cy="279" r="1.8" fill="#1B1410"></circle>
+<circle cx="114" cy="279" r="1.8" fill="#1B1410"></circle><circle cx="122" cy="279" r="1.8" fill="#1B1410"></circle>
+<path d="M64 200 L136 200 L139 230 L61 230 Z" fill="#3A3440" stroke="#1B1410" stroke-width="3.5" stroke-linejoin="round"></path>
+<rect x="91" y="102" width="18" height="18" fill="#C98B5B" stroke="#1B1410" stroke-width="3"></rect>
+<path d="M66 122 Q78 113 88 113 Q100 122 112 113 Q122 113 134 122 L138 208 L62 208 Z" fill="#FFF4DC" stroke="#1B1410" stroke-width="3.5" stroke-linejoin="round"></path>
+<path d="M88 113 Q100 122 112 113" stroke="#F07A2A" stroke-width="4" fill="none"></path>
+<path d="M82 128 L118 128 L122 146 L136 146 L140 236 L60 236 L64 146 L78 146 Z" fill="#F07A2A" stroke="#1B1410" stroke-width="3.5" stroke-linejoin="round"></path>
+<path d="M120 148 L140 236 L114 236 Z" fill="url(#migsInk)"></path>
+<path d="M82 128 L76 116 M118 128 L124 116" stroke="#1B1410" stroke-width="4" stroke-linecap="round"></path>
+<path d="M64 150 L56 154 M136 150 L144 154" stroke="#1B1410" stroke-width="4" stroke-linecap="round"></path>
+<rect x="84" y="186" width="32" height="24" rx="3" fill="#FFC93C" stroke="#1B1410" stroke-width="3"></rect>
+<path d="M90 194 L110 194" stroke="#1B1410" stroke-width="2.5" stroke-linecap="round"></path>
+<path d="M68 130 Q48 156 54 180" stroke="#1B1410" stroke-width="20" stroke-linecap="round" fill="none"></path>
+<path d="M68 130 Q48 156 54 180" stroke="#C98B5B" stroke-width="13" stroke-linecap="round" fill="none"></path>
+<path d="M69 128 Q62 136 59 146" stroke="#1B1410" stroke-width="26" stroke-linecap="round" fill="none"></path>
+<path d="M69 128 Q62 136 59 146" stroke="#FFF4DC" stroke-width="19" stroke-linecap="round" fill="none"></path>
+<line x1="52" y1="186" x2="48" y2="244" stroke="#1B1410" stroke-width="6" stroke-linecap="round"></line>
+<line x1="52" y1="186" x2="48" y2="244" stroke="#C99A5B" stroke-width="3" stroke-linecap="round"></line>
+<g transform="rotate(-6 50 206)">
+<rect x="20" y="184" width="60" height="50" rx="4" fill="#FFF4DC" stroke="#1B1410" stroke-width="3"></rect>
+<text x="50" y="206" text-anchor="middle" font-family="Bungee, sans-serif" font-size="16" fill="#E63B2E">FISH</text>
+<text x="50" y="226" text-anchor="middle" font-family="Bungee, sans-serif" font-size="16" fill="#1B1410">BALL</text>
+</g>
+<circle cx="54" cy="184" r="9.5" fill="#C98B5B" stroke="#1B1410" stroke-width="3"></circle>
+<path d="M132 130 Q160 128 162 98" stroke="#1B1410" stroke-width="20" stroke-linecap="round" fill="none"></path>
+<path d="M132 130 Q160 128 162 98" stroke="#C98B5B" stroke-width="13" stroke-linecap="round" fill="none"></path>
+<path d="M131 128 Q142 130 150 127" stroke="#1B1410" stroke-width="26" stroke-linecap="round" fill="none"></path>
+<path d="M131 128 Q142 130 150 127" stroke="#FFF4DC" stroke-width="19" stroke-linecap="round" fill="none"></path>
+<path d="M160 92 L164 56 M166 92 L176 58" stroke="#1B1410" stroke-width="6" stroke-linecap="round"></path>
+<path d="M160 92 L164 56 M166 92 L176 58" stroke="#B8B0A2" stroke-width="3" stroke-linecap="round"></path>
+<circle cx="170" cy="50" r="9" fill="#D98A3A" stroke="#1B1410" stroke-width="3"></circle>
+<path d="M166 46 Q170 43 174 46" stroke="#FFF4DC" stroke-width="2" fill="none" stroke-linecap="round"></path>
+<path d="M160 34 Q156 26 161 20 M172 32 Q168 24 173 18 M182 36 Q178 28 183 22" stroke="#1B1410" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+<circle cx="163" cy="98" r="10" fill="#C98B5B" stroke="#1B1410" stroke-width="3"></circle>
+<circle cx="60" cy="82" r="9" fill="#C98B5B" stroke="#1B1410" stroke-width="3"></circle>
+<circle cx="140" cy="82" r="9" fill="#C98B5B" stroke="#1B1410" stroke-width="3"></circle>
+<ellipse cx="100" cy="77" rx="41" ry="41" fill="#C98B5B" stroke="#1B1410" stroke-width="3.5"></ellipse>
+<ellipse cx="123" cy="88" rx="13" ry="22" fill="#9C5F36" fill-opacity="0.3"></ellipse>
+<path d="M60 60 L63 80 L70 60 Z M130 60 L137 80 L140 60 Z" fill="#1B1410"></path>
+<path d="M58 64 Q56 30 100 28 Q144 30 142 64 Q100 54 58 64 Z" fill="url(#migsBand)" stroke="#1B1410" stroke-width="3.5" stroke-linejoin="round"></path>
+<path d="M140 54 L156 46 L152 60 Z M140 58 L158 64 L146 70 Z" fill="url(#migsBand)" stroke="#1B1410" stroke-width="2.5" stroke-linejoin="round"></path>
+<circle cx="141" cy="58" r="5" fill="#E63B2E" stroke="#1B1410" stroke-width="2.5"></circle>
+<ellipse cx="84" cy="82" rx="9" ry="10" fill="#FFFFFF" stroke="#1B1410" stroke-width="2.5"></ellipse>
+<ellipse cx="116" cy="82" rx="9" ry="10" fill="#FFFFFF" stroke="#1B1410" stroke-width="2.5"></ellipse>
+<circle cx="86" cy="84" r="5" fill="#1B1410"></circle>
+<circle cx="118" cy="84" r="5" fill="#1B1410"></circle>
+<circle cx="88" cy="81.5" r="1.7" fill="#FFFFFF"></circle>
+<circle cx="120" cy="81.5" r="1.7" fill="#FFFFFF"></circle>
+<path d="M73 68 Q84 61 95 67 M105 67 Q116 61 127 68" stroke="#1B1410" stroke-width="4.5" fill="none" stroke-linecap="round"></path>
+<path d="M100 88 Q105 95 98 97" stroke="#1B1410" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+<ellipse cx="71" cy="97" rx="7" ry="4" fill="#E63B2E" fill-opacity="0.45"></ellipse>
+<ellipse cx="129" cy="97" rx="7" ry="4" fill="#E63B2E" fill-opacity="0.45"></ellipse>
+<path d="M82 100 Q100 124 118 100 Z" fill="#6B1D17" stroke="#1B1410" stroke-width="3" stroke-linejoin="round"></path>
+<path d="M85 101 L115 101 L113 106 L87 106 Z" fill="#FFFFFF"></path>
+<path d="M91 113 Q100 108 109 113 Q100 118 91 113 Z" fill="#E86A5C"></path>
+</svg>
