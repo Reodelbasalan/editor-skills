@@ -81,6 +81,7 @@ Make a ≤2000 px contact sheet (hook frames 0.0/0.5/1.0/1.5 s + one frame per b
 
 ## Reference files (read only what the task needs)
 - `references/hooks.md`: 3-layer hook system, 16 visual hook archetypes, text hook formulas, hook SFX recipes, Viral-specific hooks that won.
+- `references/fonts.md`: which font pair fits which topic, sizes, line breaks, the ₱ check. Read it for every edit with on-screen text.
 - `references/stickers-text.md`: floating sticker library (what, when, motion, SFX), important-text system, captions spec.
 - `references/broll-sync.md`: Edit Map format, b-roll rules and layouts, VO↔visual↔text↔SFX alignment, beat sync, SFX map and levels.
 - `references/quality-voice-motion.md`: 4K workflow, SFX sources (repo, CapCut pack, manual/editor mode), reliable aligned scenes, the VO no-issue checklist, sticker limits and motion-first toolkit. Read it for every edit.

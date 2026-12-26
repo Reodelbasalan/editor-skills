@@ -39,7 +39,7 @@ Rules:
 - Kinetic, not static: words build in one by one, keyword scales/underlines/highlights on its spoken word.
 - One idea per screen. If two supers fight, cut one.
 - Numbers as digits ("3 ads", "200+"), not words, on screen.
-- Fonts: bold sans heading (Poppins Black / brand font), 1 accent style (italic serif or highlighter box). Strretch ligatures off.
+- Fonts: pick the pair for the topic in `fonts.md` (client font first; Poppins Black is the house default), 1 accent style (italic serif or highlighter box). Strretch ligatures off.
 - Contrast: text box or shadow on busy footage; check on the contact sheet at phone size.
 
 ## In the portfolio engine
