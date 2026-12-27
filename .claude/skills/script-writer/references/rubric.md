@@ -25,6 +25,8 @@ Read the draft as each reviewer, one pass each, and write down the weakest line 
 ## Score caps first
 Apply the caps in `john-bojo\references\funnel-standards.md` (no VOC source → Hook/Relevance ≤7, no proof asset → Proof ≤6 + PREVIEW, unconfirmed claim → Compliance 0, broken funnel promise → Match ≤6, soft fake scarcity → Compliance ≤5) before averaging. Self-scores ran ~3 points high versus a blind panel in the 2026-11-13 test: when unsure between two scores, take the lower.
 
+Playbook caps (`john-bojo\references\hook-body-cta.md`): hook fails the swap test → Hook ≤7 · no plain USP line → Specificity ≤7 · medium/long copy or 30 s+ script with fewer than 3 distinct benefits, or an unclear offer → Offer & CTA ≤7 · no comment CTA version with its follow-through → Offer & CTA ≤8.
+
 ## Ship rule
 - Average ≥9.0, no criterion below 8, compliance = 10.
 - Loop: draft → panel → fix the 3 weakest lines → re-score. Up to 3 passes. Log each pass in the file's Review log.

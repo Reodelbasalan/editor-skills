@@ -1,5 +1,7 @@
 # Taglish hook bank
 
+For unusual hooks (lost poster, talking object, try-it-now test, reverse sell and more) and the five hook tests, use `john-bojo\references\hook-body-cta.md` section 2. Lines here are starting points; most need a sharper detail to pass the swap test.
+
 Templates, not copy-paste lines: fill with the brand's VOC words and real numbers, then check uniqueness against the brand's approved scripts. **The brand card overrides this bank** (e.g. Viral UGC: the AI clone is never the hook).
 
 Type names: each header gives the John Bojo `hooks.md` type number (#) and the Del-page type (Sitwasyon / Mali / Numero / Check muna / Kuwento) so logs line up. Each line ≤8 spoken words where possible. ⚠ = needs a Meta-safety check for regulated clients.

@@ -12,7 +12,7 @@ The strongest proof leads every asset: the ad's first 0-5 s (show it, e.g. a rea
 Say what the buyer wants (more inquiries, less time, fresh ads to test; never guaranteed) before how it works (scan, approve, edit). Process supports the outcome; it isn't the message.
 
 ## 4. One asset, one idea
-A 30 s ad carries one idea. Packages, timelines, approval steps and extras move to the caption, page or chat. A landing page for a low-ticket, message-goal offer stays short: hero → proof → what's included → price → FAQ → CTA (≈5-7 mobile screens). Don't repeat the ad's pain section if the visitor just saw it.
+A 30 s ad carries one idea (one main promise, supported by the USP and top benefits; see `hook-body-cta.md`). Packages, timelines, approval steps and extras move to the caption, page or chat. A landing page for a low-ticket, message-goal offer stays short: hero → proof → what's included → price → FAQ → CTA (≈5-7 mobile screens). Don't repeat the ad's pain section if the visitor just saw it.
 
 ## 5. Qualify at every step
 When lead quality is the account's problem (check the card), each step filters: a callout in the hook, "para sa nag-a-ads / para sa [type] business" in the copy, the price or "starts at" where the card allows, a CTA that asks something ("Message us + anong business mo"), and a first chat reply that asks a qualifying question before sending samples.

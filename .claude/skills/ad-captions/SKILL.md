@@ -13,7 +13,7 @@ description: >-
 
 # Ad captions
 
-Caption job: stop the scroll in line 1, keep the ad's promise, push one action. Reply to Del in short Taglish; deliver copy as a file plus a short change list.
+Caption job: stop the scroll in line 1, sell with the USP, benefits and offer, push one action. Reply to Del in short Taglish; deliver copy as a file plus a short change list.
 
 ## Non-negotiables (read before every job)
 
@@ -43,6 +43,8 @@ Missing facts (price, proof, slots, deadline): ask once in one batch of ≤5 que
 
 ## Step 2: Write
 
+**Start with `.claude\skills\john-bojo\references\hook-body-cta.md`** (Del's hook, body and CTA standard). Fill its ammo sheet, write 10+ raw hooks (target callouts and unusual devices), keep the best 3, then build the body so the USP, the benefits and the offer are all there. Every set includes a comment CTA version with its public reply and first DM.
+
 Open `references/formulas.md` for frameworks (PAS, AIDA, story, objection, offer-first, proof-led, callout), headline formulas with the 4U check, trust lines, CTA bank, variation design, organic/TikTok/YouTube templates and the Messenger opener. Hook lines: `.claude\skills\script-writer\references\hook-bank.md` (includes unsafe → safe rewrites).
 
 **Meta ad text specs**
@@ -63,7 +65,7 @@ Open `references/formulas.md` for frameworks (PAS, AIDA, story, objection, offer
 - FB/IG: 3-5 hashtags (IG hard limit 5), niche + location (#NegosyoTips #CaloocanBusiness), never trending tags that don't fit. IG first 125 characters are the preview.
 - TikTok: caption includes the words people search ("AI video ad tutorial", "paano gumawa ng ...") because TikTok search reads captions; 3-5 hashtags.
 - YouTube: title ≤60 characters with the main keyword early; description's first 2 lines restate the promise + CTA link; chapters for anything over 3 minutes.
-- Comment-keyword CTA ("Comment SHOES") only when something is actually sent to people who comment. Monetized pages: no engagement bait ("like if", "share if", "tag 3 friends").
+- Comment-keyword CTA ("Comment SHOES") is the default for organic. It promises something that is really sent, so confirm the auto-reply or who replies; unconfirmed = ⚠ in OPEN ITEMS. Monetized pages: no engagement bait ("like if", "share if", "tag 3 friends").
 
 **Voice**
 - Taglish level per the brand notes in docs\brands; Del's personal brand ≈59% English. Viral UGC copy calls the reader "ka-negosyo". English for intl and English-only clinic clients.
@@ -92,6 +94,9 @@ Save next to the deliverable: `FINAL OUTPUTS\<folder>\<Title> vN captions.txt` (
 <Title> vN — <Brand> · <Goal> · <Platform>
 Video hook: "<first line of the video>"
 
+AMMO: USP … · Benefits 1) … 2) … 3) … · Offer … · Proof … · Reason now …
+HOOKS: 1) [callout] …  2) [unusual: device] …  3) [proof/offer/belief] …  → Pick #n (reason)
+
 PRIMARY TEXT 1 (Short)
 ...
 PRIMARY TEXT 2 (Medium)
@@ -107,11 +112,12 @@ ORGANIC CAPTION (FB/IG)
 #tag #tag #tag
 
 PINNED COMMENT (organic, optional): ...
+COMMENT CTA: line + keyword · PUBLIC REPLY: ... · FIRST DM: ...
 MESSENGER OPENER (Message-CTA ads): ...
 TIKTOK / SHORTS TITLE: ...
 
 OPEN ITEMS: KAILANGAN PA … · ASSUMPTION …
-CHECK (✓ done · ⚠ pending, never ✓ a pending item): line-1 ≤44 ✓ · headline ≤27/40 ✓ · compliance ✓ · prices confirmed ⚠ · one CTA ✓
+CHECK (✓ done · ⚠ pending, never ✓ a pending item): swap test ✓ · USP + 3 benefits + offer ✓ · comment CTA + DM ✓ · line-1 ≤44 ✓ · headline ≤27/40 ✓ · compliance ✓ · prices confirmed ⚠ · one CTA ✓
 SCORE: Line1 9 · Match 10 · Clarity 9 · Proof 9 · CTA 10 · Distinct 9 · Platform 10 · Voice 9 · Scan 10 · Compliance 10 → 9.5 → SHIP / PREVIEW: blocked on <items> / REWORK
 REVIEW LOG: Pass 1 score → weakest 3 lines and what changed · Pass 2 …
 ```

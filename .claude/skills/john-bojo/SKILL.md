@@ -32,7 +32,7 @@ Each layer depends on the one above it. Most ads leak where a layer was skipped 
 | 3 | Market sophistication | Ano na ang paulit-ulit nilang narinig? | `references/sophistication.md` |
 | 4 | Mechanism / angle | Ano ang bago kong sasabihin, bakit paniniwalaan? | `references/mechanism.md` |
 | 5 | Offer | Bakit ngayon na? | `references/offer.md` |
-| 6 | Hook, format, ad type | Paano ko ilalabas? | `references/hooks.md`, `references/formats.md`, `references/ad-types.md` |
+| 6 | Hook, format, ad type | Paano ko ilalabas? | `references/hook-body-cta.md`, `references/hooks.md`, `references/formats.md`, `references/ad-types.md` |
 | 7 | Testing | Alin ang panalo? | `references/testing.md` |
 | - | Compliance gate (every layer) | Safe ba sa Meta at sa batas? | `references/compliance.md` |
 

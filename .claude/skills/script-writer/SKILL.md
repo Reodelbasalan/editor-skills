@@ -55,13 +55,16 @@ Open `references/structures.md` for the format's beat map and timing:
 
 Read `references/craft.md` before the first draft of a session: it holds the line-level craft (thumbstop mechanics, but/therefore retention, writing for the ear, proof hierarchy, platform-native rules, creative diversity, results diagnosis). A batch of ads = distinct concepts (change at least two of angle, persona, format, hook type, setting), not wording tweaks.
 
-**Hooks.** Write 3 hooks of different types (`.claude\skills\john-bojo\references\hooks.md` for types, `references/hook-bank.md` for Taglish templates and safe rewrites; Del's own pages use Sitwasyon / Mali / Numero / Check muna / Kuwento). Pick one, say why in a line. The hook lands in the first 3 s, uses the customer's words, and pairs with an on-screen title of 6 words or fewer that appears in the first second. Cold open (best line first) is allowed.
+**Start with `.claude\skills\john-bojo\references\hook-body-cta.md`** for every ad or promo: fill its ammo sheet, write 10+ raw hooks (target callouts and unusual devices), then build the body from the USP, top benefits and offer. For educational scripts use its hook section and comment CTA only.
 
-**Body.** One idea per line, one message per script. Every claim earns the next line. Add a pattern interrupt every 5-8 s (b-roll change, text pop, zoom, SFX) and mark it in the Visual column. Educational scripts teach for real: the exact prompt/setting on screen, numbered steps, the common mistake, a recap, then "save mo 'to" + keyword CTA.
+**Hooks.** Deliver 3 hooks of different types that pass the playbook's tests (`.claude\skills\john-bojo\references\hooks.md` for types, `references/hook-bank.md` for Taglish templates and safe rewrites; Del's own pages use Sitwasyon / Mali / Numero / Check muna / Kuwento). Pick one, say why in a line. The hook lands in the first 3 s, uses the customer's words, and pairs with an on-screen title of 6 words or fewer that appears in the first second. Cold open (best line first) is allowed.
+
+**Body.** One idea per line, one main promise per script. In an ad of 30 s or more, the USP and the top 3 benefits are said or shown on screen, and the main offer is clear before the CTA; remaining inclusions go to the caption. Every claim earns the next line. Add a pattern interrupt every 5-8 s (b-roll change, text pop, zoom, SFX) and mark it in the Visual column. Educational scripts teach for real: the exact prompt/setting on screen, numbered steps, the common mistake, a recap, then "save mo 'to" + keyword CTA.
 
 **CTA.** One CTA. Split it in two:
 - *Spoken CTA*: one line, ≤6 words, ≈2 s, in the last 2 s (e.g. "I-message mo lang kami."). If the card's winner DNA has a CTA style (e.g. Viral UGC: plain "Message us"), that wins.
 - *On-screen CTA*: the brand line (ACU "MESSAGE US"; Viral UGC "Message Us Now to Secure Yours"; client CTAs from their card) and, if real, what they get ("Sesend namin yung sample"). Keywords for comment/auto-reply go here and in the caption.
+- *Comment version*: every ad or promo script gets one under Alternates ("Comment mo lang, 'SAMPLE'.") with the keyword, public reply and first DM. For organic videos it is the main CTA.
 Loopable last line for TikTok/Reels when possible.
 
 **Variables still being tested.** If the card marks something as an open A/B test (price in the ad or not, clone shown or not), write the card's default and add the alternate line(s) under "Alternates" so both versions can be voiced in one go.
@@ -102,6 +105,9 @@ Save to `John Bojo\scripts\<slug>\<YYYY-MM-DD> <title> vN.md` for ads/brand work
 Brand · Format · Platform/aspect · Length target · Speaker · Goal/CTA
 Angle · Awareness start→end · Hook type (from card)
 
+## Ammo
+USP … · Benefits 1) … 2) … 3) … · Offer … · Proof … · Reason now … (ads and promos)
+
 ## Hook options
 1. [type] ...   2. [type] ...   3. [type] ...   → Pick: #n (reason)
 
@@ -109,7 +115,7 @@ Angle · Awareness start→end · Hook type (from card)
 | # | Time | VO (spoken) | CAP / on-screen text | Visual / shot | SFX / beat |
 
 ## Alternates
-Lines for open A/B tests or Meta-safe "safe takes" (each with the row # it replaces).
+Comment CTA (spoken + on-screen + keyword · public reply · first DM). Lines for open A/B tests or Meta-safe "safe takes" (each with the row # it replaces).
 
 ## Production notes
 Music mood + BPM, b-roll list (with source file or "need to shoot/fetch"), props/wardrobe (shoot), pronunciation notes, AI label needed (yes/no).
@@ -118,6 +124,7 @@ Music mood + BPM, b-roll list (with source file or "need to shoot/fetch"), props
 KAILANGAN PA: facts to confirm before voicing/shipping · ASSUMPTION: strategy guesses made under "ikaw na bahala".
 
 ## Self-check (✓ done · ⚠ pending, never ✓ a pending item)
+Swap test ✓ · USP + 3 benefits + offer ✓ · Comment CTA + DM ✓
 Words: n (≈ n s) · Hook ≤3 s ✓ · Title ≤6 words ✓ · Interrupt every 5-8 s ✓ · One CTA ✓
 Digits in VO: none ✓ · Compliance ✓ · Claims/prices confirmed ⚠ (₱ price pending) · Message match ✓
 Score: Hook 9 · Clarity 10 · Relevance 9 · Proof 9 · Retention 9 · CTA 10 · Ear 9 · Visual 9 · Voice 10 · Compliance 10 → 9.4 → SHIP / PREVIEW: blocked on <items> / REWORK

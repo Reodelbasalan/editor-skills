@@ -11,6 +11,8 @@ Ito ang mga "skill" (expert brain) ng studio. Kopyahin ang `.claude\skills\` ng 
 | `john-bojo` | Creative strategy: angles, hooks, offers, audits |
 | `karatula-komiks` | 2D Pinoy animation style ni Del (Karatula Komiks) |
 
+**Hook, Body, CTA standard:** `script-writer` at `ad-captions` ay parehong gumagamit ng `john-bojo\references\hook-body-cta.md` (kakaibang hooks, USP + benefits + offer, comment CTA na may kasunod na DM). Kopyahin silang tatlo nang magkakasama.
+
 **Mga paalala:**
 - Kapag sinabi ng skill na "memory file" o "brand notes", ang ibig sabihin ay `docs\brands\` sa kit. Kung wala doon ang brand, tanungin si Del.
 - Ang "Strategy Card" ni John Bojo (`John Bojo\brands\`) ay wala sa kit. Hingin kay Del kung kailangan.

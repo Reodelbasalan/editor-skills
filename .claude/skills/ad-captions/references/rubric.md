@@ -12,7 +12,7 @@
 |---|---|---|
 | 1 | Line-1 stop power | Hook stands alone in the first ~40-125 characters |
 | 2 | Message match | Same promise as the video hook, landing page and chat opener |
-| 3 | Clarity | One idea per variation, understood in 2 seconds |
+| 3 | Clarity | One main promise per variation, understood in 2 seconds; every benefit supports it |
 | 4 | Specificity & proof | Real numbers, names of things, timeframes; zero vague superlatives |
 | 5 | Offer & CTA | One clear action matching the button; says what happens next |
 | 6 | Variation distinctness | Each variation is a different angle/framework/length |
@@ -23,6 +23,8 @@
 
 ## Score caps first
 Apply the caps in `john-bojo\references\funnel-standards.md` (no VOC source → Hook/Relevance ≤7, no proof asset → Proof ≤6 + PREVIEW, unconfirmed claim → Compliance 0, broken funnel promise → Match ≤6, soft fake scarcity → Compliance ≤5) before averaging. Self-scores ran ~3 points high versus a blind panel in the 2026-11-13 test: when unsure between two scores, take the lower.
+
+Playbook caps (`john-bojo\references\hook-body-cta.md`): hook fails the swap test → Line 1 ≤7 · no plain USP line → Specificity ≤7 · medium/long copy or 30 s+ script with fewer than 3 distinct benefits, or an unclear offer → Offer & CTA ≤7 · no comment CTA version with its follow-through → Offer & CTA ≤8.
 
 ## Ship rule
 Average ≥9.0, nothing below 8, compliance 10. Loop: draft → panel → rewrite the weakest 3 lines → re-score, up to 3 passes, logged in REVIEW LOG. Outcomes: **SHIP** · **PREVIEW: blocked on <items>** (craft at bar, real inputs missing) · **REWORK** (craft below bar; name the criterion). If proof or offer is the bottleneck, tell Del instead of polishing. Put one scorecard line in the file and in the chat reply.

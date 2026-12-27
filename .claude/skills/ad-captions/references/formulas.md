@@ -1,5 +1,6 @@
 # Copy formulas and swipe file
 
+Hooks, body order and comment CTAs: `john-bojo\references\hook-body-cta.md`. The frameworks below give each variation its shape; the ammo sheet there gives it substance. Price and quantity templates don't apply to brands that ban them (Viral UGC's own offers).
 Fill templates with the card's VOC words and real facts. Never ship a template line unchanged.
 
 ## 1. First line (the only line most people read)
@@ -15,11 +16,12 @@ Fill templates with the card's VOC words and real facts. Never ship a template l
 **Medium / AIDA (cold-warm)**
 ```
 [Hook line]
-[Interest: why the usual way fails, 1-2 lines]
+[Bridge + USP: why the usual way fails, what we do differently, 1-2 lines]
 ✅ [Benefit 1]
 ✅ [Benefit 2]
 ✅ [Benefit 3]
-[Offer line, real price/slots]
+[Offer: main thing + inclusions + bonus, real price/slots where the brand allows]
+[Proof or objection answer, 1 line]
 👉 [CTA + what happens next]
 ```
 
@@ -56,6 +58,7 @@ Situation → turning point → mechanism → result (real) → offer → CTA. S
 - Landing: "Tap 'Learn More' para makita yung buong details."
 - Booking: "Book na ng slot mo, [n] slots lang per day." (real limit only)
 - Organic keyword: "Comment 'GUIDE', ise-send namin sa inbox mo." (only if it's really sent)
+- Organic qualifier: "Comment mo kung anong business mo, sesendan ka namin ng sample na bagay sa'yo." (only if it's really sent)
 - Viral UGC: "Message Us Now to Secure Yours" · ACU: "MESSAGE US"
 
 ## 6. Variation design (Meta multi-text testing)
