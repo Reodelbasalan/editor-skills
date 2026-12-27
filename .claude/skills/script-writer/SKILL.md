@@ -62,7 +62,7 @@ Read `references/craft.md` before the first draft of a session: it holds the lin
 **Body.** One idea per line, one main promise per script. In an ad of 30 s or more, the USP and the top 3 benefits are said or shown on screen, and the main offer is clear before the CTA; remaining inclusions go to the caption. Every claim earns the next line. Add a pattern interrupt every 5-8 s (b-roll change, text pop, zoom, SFX) and mark it in the Visual column. Educational scripts teach for real: the exact prompt/setting on screen, numbered steps, the common mistake, a recap, then "save mo 'to" + keyword CTA.
 
 **CTA.** One CTA. Split it in two:
-- *Spoken CTA*: one line, ≤6 words, ≈2 s, in the last 2 s (e.g. "I-message mo lang kami."). If the card's winner DNA has a CTA style (e.g. Viral UGC: plain "Message us"), that wins.
+- *Spoken CTA*: one line in the last 2-4 s, up to about 12 words, with what they get (e.g. "I-message mo kung anong negosyo mo, ise-send namin yung detalye."). If the card's winner DNA has a CTA style (e.g. Viral UGC: plain "Message us"), that wins.
 - *On-screen CTA*: the brand line (ACU "MESSAGE US"; Viral UGC "Message Us Now to Secure Yours"; client CTAs from their card) and, if real, what they get ("Sesend namin yung sample"). Keywords for comment/auto-reply go here and in the caption.
 - *Comment version*: every ad or promo script gets one under Alternates ("Comment mo lang, 'SAMPLE'.") with the keyword, public reply and first DM. For organic videos it is the main CTA.
 Loopable last line for TikTok/Reels when possible.

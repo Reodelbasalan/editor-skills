@@ -40,10 +40,10 @@ Playbook caps (`john-bojo\references\hook-body-cta.md`): hook fails the swap tes
 - 8/10: "Business owner, bakit walang nagme-message sa ads mo?" (callout + relevant pain, but generic wording and visual not specified)
 - 10/10: "₱500 na boost, dalawang 'HM po' lang." + title "BOOST ≠ ADS" + first frame of a dead Messenger inbox (specific, recognizable pain in their words, see/read/hear aligned, opens a loop: so what works?)
 
-**CTA (spoken ≤6 words; detail goes on screen)**
+**CTA (spoken ≤12 words, says what they get)**
 - 5/10: "Message us for more info!" (generic, no reason)
 - 7/10: "I-message mo kami ngayon din!" (clear, but no next step and fake-urgent)
-- 10/10: spoken "I-message mo lang kami." + on-screen "Message Us Now to Secure Yours · Sesend namin yung sample na pang-[industry] mo" (low friction, brand line, real next step)
+- 10/10: spoken "I-message mo kung anong negosyo mo, sesendan ka namin ng sample." (only if a sample exists) + on-screen "Message Us Now to Secure Yours · Sesend namin yung sample na pang-[industry] mo" (low friction, brand line, real next step)
 
 **Retention**
 - 6/10: list of features joined by "tapos".

@@ -6,7 +6,7 @@ Timings assume ≈2.5 spoken words/s (Taglish). Words in brackets are targets, n
 0-3 hook (pain or outcome) → 3-10 mechanism/offer in one line + proof flash → 10-15 CTA.
 Best for retargeting and most-aware audiences. One idea only.
 
-## Ad: 30 s (≈70-75 words)
+## Ad: 30 s (≈65-75 words)
 | Time | Beat |
 |---|---|
 | 0-3 | Hook (pattern-break line + on-screen title) |
@@ -14,7 +14,7 @@ Best for retargeting and most-aware audiences. One idea only.
 | 8-15 | Why the usual way fails → mechanism reveal |
 | 15-23 | Proof or demo (show it) + what they get |
 | 23-27 | Offer / price / real urgency |
-| 27-30 | One-line CTA |
+| 26-30 | One-line CTA with what they get |
 
 ## Ad: 45-60 s (≈110-150 words)
 Hook → story or situation (relatable scene) → problem → failed solutions → mechanism (3 steps) → proof → offer stack → objection handled → CTA. Pattern interrupt every 5-8 s.

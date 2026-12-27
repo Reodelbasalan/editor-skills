@@ -41,6 +41,8 @@ Missing facts (price, proof, slots, deadline): ask once in one batch of ≤5 que
 | F. Delivery set (with every video) | 2-3 caption/title ideas, one line each + full text of the pick |
 | G. Messenger first reply / keyword auto-reply | the opener that continues the ad's promise |
 
+Plain "caption" with no mention of an ad = job B (organic), with a comment CTA. "Ad", "boost" or "primary text" = job A. Don't deliver both sets unless asked; the one-ad-plus-caption request gets the script and job B.
+
 ## Step 2: Write
 
 **Start with `.claude\skills\john-bojo\references\hook-body-cta.md`** (Del's hook, body and CTA standard). Fill its ammo sheet, write 10+ raw hooks (target callouts and unusual devices), keep the best 3, then build the body so the USP, the benefits and the offer are all there. Every set includes a comment CTA version with its public reply and first DM.
