@@ -1,6 +1,6 @@
 # Niche playbook (any business Viral edits for)
 
-The 5 laws never change; what changes per niche is **what the viewer must see to believe**, the policy limits, and the mood. Find the niche below (or the closest one), take its hook visual, proof shots, stickers and grade, then build the Edit Map. A new niche: fill the same 6 columns before editing and add a row here.
+The 7 laws never change; what changes per niche is **what the viewer must see to believe**, the policy limits, and the mood. Find the niche below (or the closest one), take its hook visual, proof shots, stickers and grade, then build the Edit Map. A new niche: fill the same 6 columns before editing and add a row here.
 
 | Niche | Hook visual that works | Proof shots (must show) | Stickers / text | Grade + music | Policy / careful |
 |---|---|---|---|---|---|

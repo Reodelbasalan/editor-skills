@@ -4,7 +4,7 @@ Ito ang mga "skill" (expert brain) ng studio. Kopyahin ang `.claude\skills\` ng 
 
 | Skill | Gamit |
 |---|---|
-| `viral-editor` | DEFAULT sa bawat edit: Edit Map (salita → visual → text → sticker → SFX), hook, b-roll, effects menu (V5: 23 effects), QC scorecard, thumbnails |
+| `viral-editor` | DEFAULT sa bawat edit: pag-edit sa AdStudio (`references\adstudio.md`), Edit Map (salita → visual → text → sticker → SFX), hook, b-roll, effects menu (V5: 23 effects), QC scorecard, thumbnails |
 | `script-writer` | Scripts na VO-ready: ads, reels, tutorials, VSL, explainers |
 | `ad-captions` | Meta ad text, post captions, titles, hashtags, comment-keyword CTA |
 | `web-builder` | Landing pages at websites (static HTML) |
